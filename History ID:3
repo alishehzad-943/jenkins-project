@@ -73,11 +73,11 @@
    73  docker exec conta2 ls /text_files
    74  docker exec conta3 ls /text_files
    75  clear
-   76   sudo docker exec conta2 bash -c "ls -l /text_file | sort -k5n"
+   76   sudo docker exec conta2 bash -c "ls -l /text_files | sort -k5n"
    77  clear
    78   sudo docker exec conta2 bash -c "ls -l /text_files | sort -k5n"
    79   sudo docker exec conta3 bash -c "ls -l /text_files | sort -k5n"
-   80   sudo docker exec conta3 bash -c "ls -l /text_files"
+   80   sudo docker exec conta1 bash -c "ls -l /text_files"
    81  clear
    82  touch HOUSE_OF_THE_DOCKERS.txt
    83  ls
